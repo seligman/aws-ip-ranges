@@ -1,6 +1,6 @@
 {
-  "syncToken": "1796139425",
-  "createDate": "2026-12-01-15-37-05",
+  "syncToken": "1796144225",
+  "createDate": "2026-12-01-16-57-05",
   "prefixes": [
     {
       "ip_prefix": "3.4.12.4/32",
@@ -22639,12 +22639,6 @@
       "region": "us-west-2",
       "service": "AMAZON",
       "network_border_group": "us-west-2"
-    },
-    {
-      "ip_prefix": "1.178.86.0/24",
-      "region": "ap-southeast-3",
-      "service": "AMAZON",
-      "network_border_group": "ap-southeast-3"
     },
     {
       "ip_prefix": "1.178.172.0/23",
@@ -49083,12 +49077,6 @@
       "network_border_group": "eu-west-1"
     },
     {
-      "ip_prefix": "1.178.86.0/24",
-      "region": "ap-southeast-3",
-      "service": "EC2",
-      "network_border_group": "ap-southeast-3"
-    },
-    {
       "ip_prefix": "3.2.106.0/24",
       "region": "us-west-2",
       "service": "EC2",
@@ -55779,6 +55767,12 @@
       "network_border_group": "us-east-2"
     },
     {
+      "ip_prefix": "3.43.80.0/25",
+      "region": "us-east-2",
+      "service": "CODEBUILD",
+      "network_border_group": "us-east-2"
+    },
+    {
       "ip_prefix": "52.15.247.208/29",
       "region": "us-east-2",
       "service": "CODEBUILD",
@@ -61695,6 +61689,12 @@
       "network_border_group": "ap-northeast-1"
     },
     {
+      "ip_prefix": "13.197.174.0/23",
+      "region": "ap-northeast-1",
+      "service": "EFS",
+      "network_border_group": "ap-northeast-1"
+    },
+    {
       "ip_prefix": "54.116.148.128/25",
       "region": "ap-northeast-2",
       "service": "EFS",
@@ -62122,6 +62122,18 @@
     },
     {
       "ip_prefix": "32.202.228.0/22",
+      "region": "us-east-1",
+      "service": "EFS",
+      "network_border_group": "us-east-1"
+    },
+    {
+      "ip_prefix": "32.202.232.0/23",
+      "region": "us-east-1",
+      "service": "EFS",
+      "network_border_group": "us-east-1"
+    },
+    {
+      "ip_prefix": "32.202.234.0/23",
       "region": "us-east-1",
       "service": "EFS",
       "network_border_group": "us-east-1"
