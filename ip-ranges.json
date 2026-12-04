@@ -1,6 +1,6 @@
 {
-  "syncToken": "1796389625",
-  "createDate": "2026-12-04-13-07-05",
+  "syncToken": "1796394425",
+  "createDate": "2026-12-04-14-27-05",
   "prefixes": [
     {
       "ip_prefix": "3.4.12.4/32",
@@ -2899,6 +2899,12 @@
       "region": "us-west-1",
       "service": "AMAZON",
       "network_border_group": "us-west-1"
+    },
+    {
+      "ip_prefix": "3.45.144.0/20",
+      "region": "sa-west-1",
+      "service": "AMAZON",
+      "network_border_group": "sa-west-1"
     },
     {
       "ip_prefix": "15.221.36.0/22",
@@ -42085,6 +42091,12 @@
       "region": "us-west-1",
       "service": "EC2",
       "network_border_group": "us-west-1"
+    },
+    {
+      "ip_prefix": "3.45.144.0/20",
+      "region": "sa-west-1",
+      "service": "EC2",
+      "network_border_group": "sa-west-1"
     },
     {
       "ip_prefix": "46.51.192.0/20",
