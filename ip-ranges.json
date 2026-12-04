@@ -1,6 +1,6 @@
 {
-  "syncToken": "1796374625",
-  "createDate": "2026-12-04-08-57-05",
+  "syncToken": "1796381825",
+  "createDate": "2026-12-04-10-57-05",
   "prefixes": [
     {
       "ip_prefix": "3.4.12.4/32",
@@ -61852,6 +61852,12 @@
     },
     {
       "ip_prefix": "51.72.26.128/25",
+      "region": "eusc-de-east-1",
+      "service": "EFS",
+      "network_border_group": "eusc-de-east-1"
+    },
+    {
+      "ip_prefix": "51.72.40.0/25",
       "region": "eusc-de-east-1",
       "service": "EFS",
       "network_border_group": "eusc-de-east-1"
