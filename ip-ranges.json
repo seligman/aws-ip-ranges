@@ -1,6 +1,6 @@
 {
-  "syncToken": "1796617625",
-  "createDate": "2026-12-07-04-27-05",
+  "syncToken": "1796624825",
+  "createDate": "2026-12-07-06-27-05",
   "prefixes": [
     {
       "ip_prefix": "3.4.12.4/32",
@@ -67346,7 +67346,7 @@
       "ipv6_prefix": "2600:f0fb:c00a::/48",
       "region": "us-east-1",
       "service": "AMAZON",
-      "network_border_group": "us-east-1"
+      "network_border_group": "us-east-1-chi-2"
     },
     {
       "ipv6_prefix": "2606:7b40:10ff:80::/59",
@@ -91958,7 +91958,7 @@
       "ipv6_prefix": "2600:f0fb:c00a::/48",
       "region": "us-east-1",
       "service": "EC2",
-      "network_border_group": "us-east-1"
+      "network_border_group": "us-east-1-chi-2"
     },
     {
       "ipv6_prefix": "2606:7b40:10ff:80::/59",
