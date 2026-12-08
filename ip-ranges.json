@@ -1,6 +1,6 @@
 {
-  "syncToken": "1796753825",
-  "createDate": "2026-12-08-18-17-05",
+  "syncToken": "1796761025",
+  "createDate": "2026-12-08-20-17-05",
   "prefixes": [
     {
       "ip_prefix": "3.4.12.4/32",
@@ -2029,6 +2029,12 @@
       "region": "us-east-1",
       "service": "AMAZON",
       "network_border_group": "us-east-1"
+    },
+    {
+      "ip_prefix": "15.248.200.66/32",
+      "region": "ap-south-1",
+      "service": "AMAZON",
+      "network_border_group": "ap-south-1"
     },
     {
       "ip_prefix": "23.228.220.0/24",
@@ -13665,6 +13671,12 @@
       "network_border_group": "us-east-1"
     },
     {
+      "ip_prefix": "15.248.200.64/32",
+      "region": "ap-south-1",
+      "service": "AMAZON",
+      "network_border_group": "ap-south-1"
+    },
+    {
       "ip_prefix": "35.50.177.0/24",
       "region": "sa-east-1",
       "service": "AMAZON",
@@ -16759,6 +16771,12 @@
       "region": "us-east-1",
       "service": "AMAZON",
       "network_border_group": "us-east-1"
+    },
+    {
+      "ip_prefix": "15.248.200.67/32",
+      "region": "ap-south-1",
+      "service": "AMAZON",
+      "network_border_group": "ap-south-1"
     },
     {
       "ip_prefix": "16.214.52.0/22",
@@ -20230,6 +20248,12 @@
     },
     {
       "ip_prefix": "15.248.24.0/22",
+      "region": "ap-south-1",
+      "service": "AMAZON",
+      "network_border_group": "ap-south-1"
+    },
+    {
+      "ip_prefix": "15.248.200.65/32",
       "region": "ap-south-1",
       "service": "AMAZON",
       "network_border_group": "ap-south-1"
