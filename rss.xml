@@ -5,6 +5,14 @@
     <link>https://github.com/seligman/aws-ip-ranges</link>
     <description>Changes to AWS's IP Ranges</description>
     <item>
+      <title>AWS IP Ranges update for 2026-12-11 01:17:05</title>
+      <link>https://github.com/seligman/aws-ip-ranges#20261211011705</link>
+      <description><![CDATA[
+Changed by -256<br><br>
+Removed 1.178.86.0/24<br>
+]]></description>
+    </item>
+    <item>
       <title>AWS IP Ranges update for 2026-12-10 23:07:05</title>
       <link>https://github.com/seligman/aws-ip-ranges#20261210230705</link>
       <description><![CDATA[
@@ -160,14 +168,6 @@ Added 1.178.86.0/24<br>
       <link>https://github.com/seligman/aws-ip-ranges#20261208213705</link>
       <description><![CDATA[
 No changes to IPs
-]]></description>
-    </item>
-    <item>
-      <title>AWS IP Ranges update for 2026-12-08 20:17:05</title>
-      <link>https://github.com/seligman/aws-ip-ranges#20261208201705</link>
-      <description><![CDATA[
-Changed by +4<br><br>
-Added 15.248.200.64/30<br>
 ]]></description>
     </item>
     <item>
