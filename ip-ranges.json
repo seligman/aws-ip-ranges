@@ -1,6 +1,6 @@
 {
-  "syncToken": "1797010625",
-  "createDate": "2026-12-11-17-37-05",
+  "syncToken": "1797028625",
+  "createDate": "2026-12-11-22-37-05",
   "prefixes": [
     {
       "ip_prefix": "3.4.12.4/32",
@@ -42835,6 +42835,12 @@
       "region": "ap-southeast-1",
       "service": "EC2",
       "network_border_group": "ap-southeast-1"
+    },
+    {
+      "ip_prefix": "56.244.0.0/16",
+      "region": "ap-south-1",
+      "service": "EC2",
+      "network_border_group": "ap-south-1"
     },
     {
       "ip_prefix": "204.236.128.0/18",
