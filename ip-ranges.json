@@ -1,6 +1,6 @@
 {
-  "syncToken": "1798055825",
-  "createDate": "2026-12-23-19-57-05",
+  "syncToken": "1798063025",
+  "createDate": "2026-12-23-21-57-05",
   "prefixes": [
     {
       "ip_prefix": "3.4.12.4/32",
@@ -1255,6 +1255,12 @@
       "region": "ap-southeast-3",
       "service": "AMAZON",
       "network_border_group": "ap-southeast-3"
+    },
+    {
+      "ip_prefix": "103.14.5.0/24",
+      "region": "GLOBAL",
+      "service": "AMAZON",
+      "network_border_group": "GLOBAL"
     },
     {
       "ip_prefix": "150.222.52.224/27",
@@ -4633,6 +4639,12 @@
       "region": "ap-south-1",
       "service": "AMAZON",
       "network_border_group": "ap-south-1"
+    },
+    {
+      "ip_prefix": "103.14.4.0/24",
+      "region": "GLOBAL",
+      "service": "AMAZON",
+      "network_border_group": "GLOBAL"
     },
     {
       "ip_prefix": "150.222.112.0/24",
@@ -22837,12 +22849,6 @@
       "region": "us-west-2",
       "service": "AMAZON",
       "network_border_group": "us-west-2"
-    },
-    {
-      "ip_prefix": "1.178.86.0/24",
-      "region": "ap-southeast-3",
-      "service": "AMAZON",
-      "network_border_group": "ap-southeast-3"
     },
     {
       "ip_prefix": "1.178.172.0/23",
@@ -49563,12 +49569,6 @@
       "network_border_group": "eu-west-1"
     },
     {
-      "ip_prefix": "1.178.86.0/24",
-      "region": "ap-southeast-3",
-      "service": "EC2",
-      "network_border_group": "ap-southeast-3"
-    },
-    {
       "ip_prefix": "3.2.106.0/24",
       "region": "us-west-2",
       "service": "EC2",
@@ -54513,6 +54513,12 @@
       "network_border_group": "GLOBAL"
     },
     {
+      "ip_prefix": "103.14.5.0/24",
+      "region": "GLOBAL",
+      "service": "GLOBALACCELERATOR",
+      "network_border_group": "GLOBAL"
+    },
+    {
       "ip_prefix": "35.34.105.0/24",
       "region": "eu-west-3",
       "service": "GLOBALACCELERATOR",
@@ -54580,6 +54586,12 @@
     },
     {
       "ip_prefix": "15.197.32.0/23",
+      "region": "GLOBAL",
+      "service": "GLOBALACCELERATOR",
+      "network_border_group": "GLOBAL"
+    },
+    {
+      "ip_prefix": "103.14.4.0/24",
       "region": "GLOBAL",
       "service": "GLOBALACCELERATOR",
       "network_border_group": "GLOBAL"
